@@ -45,11 +45,12 @@ svg.m{filter:drop-shadow(2.5px 0 0 #fff) drop-shadow(-2.5px 0 0 #fff) drop-shado
 <g id="i8" stroke="#26304a" stroke-width="4" stroke-linejoin="round"><path d="M20 50h80v60H20z" fill="#fff"/><path d="M8 54 60 10l52 44-9 9-43-36-43 36z" fill="#ff7a24"/><path d="M50 92h20v18H50z" fill="#ffc02e" stroke-width="3"/><use href="#face" x="60" y="66"/></g>
 <g id="shield" stroke="#26304a" stroke-width="4" stroke-linejoin="round"><path d="M22 50q0-32 38-32t38 32z" fill="#12275a"/><path d="M14 50h92v11H14z" fill="#1d3a7a"/><path d="M26 61h68v20q0 28-34 30Q26 109 26 81z" fill="#ffd9b8"/><path d="m60 26 3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1z" fill="#ffd91a" stroke-width="2.500"/><use href="#face" x="60" y="80"/></g>
 <g id="tap" stroke="#26304a" stroke-width="4" stroke-linejoin="round"><path d="M60 8q36 42 36 66a36 36 0 0 1-72 0Q24 50 60 8z" fill="#5fa8ea"/><path d="m64 88-6 14h12l-8 14" fill="none" stroke="#ffd91a" stroke-width="5"/><use href="#face" x="60" y="68"/></g></defs></svg>
+<style>@media(max-width:600px){nav{flex-wrap:wrap}nav a{flex:1 1 40%!important;white-space:nowrap}}</style>
 <style>
 header .w{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding-block:18px}
 header h1{font-size:clamp(20px,3.4vw,28px);line-height:1.3}header small{display:block;font-size:14px;color:var(--soft);font-weight:400}
 nav{display:flex;gap:4px;background:var(--cream);padding:4px;border-radius:14px}nav a{color:inherit;text-decoration:none;border-radius:11px;min-height:44px;padding:0 16px;font-weight:500;display:flex;align-items:center;justify-content:center}nav a:hover{background:var(--navy);color:#fff}@media(max-width:600px){nav{width:100%}nav a{flex:1}}
-.pick{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;background:var(--cream);padding:4px;border-radius:14px;margin-bottom:8px}.pick button{border:0;background:none;border-radius:11px;min-height:44px;padding:0;font-weight:500}.pick button:hover{background:#ffd0e2}.pick [aria-pressed=true]{background:var(--navy);color:#fff}
+.pick{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;background:var(--cream);padding:4px;border-radius:14px;margin-bottom:8px}.pick button{border:0;background:none;border-radius:11px;min-height:44px;padding:0;font-weight:500}.pick button:hover{background:#ffd0e2}.pick button[aria-pressed=true]{background:var(--navy);color:#fff}
 @media(max-width:700px){.pick{grid-template-columns:repeat(6,minmax(0,1fr))}}
 .big{font-size:clamp(34px,5vw,54px);line-height:1.15;font-weight:700}.big small{font-size:.55em;font-weight:600}.mid{font-size:clamp(28px,3.4vw,38px)}
 .b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.top{grid-column:span 2;background:#6fcf2c;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 20px;align-items:end}.top .sign{background:#fff;border-radius:16px;padding:8px 16px;box-shadow:0 5px 0 #4ba317;width:210px;max-width:100%}.top .sign img{display:block;width:100%}.top>svg{width:clamp(110px,18vw,200px);grid-column:2;grid-row:1/3;align-self:center}.top p{font-size:17px}
@@ -71,7 +72,7 @@ nav{display:flex;gap:4px;background:var(--cream);padding:4px;border-radius:14px}
 <path d="M76 190v8M146 190v8" stroke-width="10"/></g>
 <text x="207" y="90" text-anchor="middle" font-size="22" font-weight="700" fill="#9a5b00" font-family="Prompt,sans-serif">฿</text>
 <g fill="#3a1a0a"><ellipse cx="82" cy="116" rx="7" ry="9"/><ellipse cx="128" cy="116" rx="7" ry="9"/><circle cx="84.500" cy="112" r="2.800" fill="#fff"/><circle cx="130.500" cy="112" r="2.800" fill="#fff"/><path d="M92 128q13 5 26 0-2 18-13 18t-13-18z"/></g><path d="M98 141q7-6 14 0-7 6-14 0z" fill="#ff7f7f"/><g fill="#ff9e8c"><ellipse cx="66" cy="132" rx="9" ry="6"/><ellipse cx="143" cy="134" rx="8" ry="5"/></g></svg></section>
-<section class="c bk"><h3>เงินสดและเงินฝาก 30 พ.ย. 69</h3><div class="big mid n">5,351,236<small>.32</small></div><div class="rows"><div><span>ออมทรัพย์ กสิกรไทย</span><span class="n">5,297,499.52</span></div><div><span>กระแสรายวัน กสิกรไทย</span><span class="n">30,000.00</span></div><div><span>เงินฝากระหว่างทาง</span><span class="n">18,736.80</span></div><div><span>เงินสดย่อย</span><span class="n">5,000.00</span></div></div><p>มีเช็คค้างจ่าย 298,824.30 ที่จะตัดออกจากบัญชี</p></section></div>
+<section class="c bk" aria-live="polite"><h3 id="bt"></h3><div class="big mid n" id="bv"></div><div class="rows" id="br"></div><p id="bn"></p></section></div>
 <div class="half"><section class="c" style="background:#ffd0e2"><h3>รายรับ</h3><div class="big mid n" id="iv"></div><div class="rows" id="ir"></div></section><section class="c" style="background:var(--yellow)"><h3>รายจ่าย</h3><div class="big mid n" id="ev"></div><div class="rows" id="er"></div></section></div>
 </div>
 
@@ -144,6 +145,8 @@ const OUT=[
 const LOOK=[['shield','#12275a','#ffd91a','#fff'],['tree','#a8e57c','#12275a'],['i1','#ffd0e2','#12275a'],['tap','#bfeaf7','#12275a'],['i2','#ffc98a','#12275a'],['i6','#fff3a6','#12275a'],['box','#e3dcf8','#12275a']];
 const FA=[['เงินสดและเงินฝากธนาคาร',5351236.32,5684990.19],['ลูกหนี้ (ยอดค้างชำระ)',1520972.56,1553425.26],['อุปกรณ์สุทธิ',382455.25,391565.71],['เงินทดรองจ่าย',52800,52800],['รวมสินทรัพย์',7307464.13,7682781.16,1]];
 const FL=[['เช็คค้างจ่าย',298824.30,300095.46],['ค่าส่วนกลางรับล่วงหน้า',303803.30,607606.60],['ค่าใช้จ่ายค้างจ่าย',64825.28,61507.38],['เงินรับที่ไม่ทราบผู้โอน',20149.26,19049.26],['เงินค้ำประกันตกแต่ง',15000,35000],['รับล่วงหน้าอื่น',279.20,279.20],['รวมหนี้สิน',702881.34,1023537.90,1],['ส่วนของสมาชิก',6604582.79,6659243.26,1]];
+// เงินคงเหลือสิ้นเดือนจากงบฐานะการเงิน: ลำดับเดือน:[ออมทรัพย์,กระแสรายวัน,เงินฝากระหว่างทาง,เงินสดย่อย,เช็คค้างจ่าย] เติมเดือนอื่นเมื่อได้งบ
+const BK={9:[5644752.99,16500.40,18736.80,5000,300095.46],10:[5297499.52,30000,18736.80,5000,298824.30]},BE=[31,28,31,30,31,30,31,31,30,31,30,31];
 const $=i=>document.getElementById(i),sum=a=>a.reduce((x,y)=>x+y,0),all=M.map((_,i)=>i);
 const f=(v,d=2)=>(Math.round(v*10**d)<0?'−':'')+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const big=v=>{const [a,b]=f(v).split('.');return a+'<small>.'+b+'</small>'};
@@ -159,6 +162,11 @@ const show=()=>{
  $('nt').textContent=(sel<0?'ม.ค.–พ.ย. 69 ':'เดือน '+nm+' ')+(N<0?'รายจ่ายมากกว่ารายรับ':'รายรับมากกว่ารายจ่าย');$('nv').innerHTML=big(Math.abs(N));$('nd').textContent=`รายรับ ${f(I)} หักรายจ่าย ${f(E)}`;
  $('iv').innerHTML=big(I);$('ev').innerHTML=big(E);
  $('ir').innerHTML=IN.map(r=>[r[0],at(r,s)]).filter(r=>Math.abs(r[1])>.004).sort((a,b)=>b[1]-a[1]).map(r=>row(r[0],f(r[1]))).join('')+row('รวม',f(I),'tot');
+ const bi=sel<0?M.length-1:sel,bk=BK[bi],bs=k=>sum(k.slice(0,4));
+ $('bt').textContent='เงินสดและเงินฝาก '+BE[bi]+' '+M[bi]+' 69';
+ if(bk){const pv=BK[bi-1],df=pv?bs(bk)-bs(pv):0;$('bv').innerHTML=big(bs(bk));$('br').innerHTML=['ออมทรัพย์ กสิกรไทย','กระแสรายวัน กสิกรไทย','เงินฝากระหว่างทาง','เงินสดย่อย'].map((n,i)=>row(n,f(bk[i]))).join('')+row('รวม',f(bs(bk)),'tot');
+  $('bn').textContent=(pv?(df<0?'ลดลง':'เพิ่มขึ้น')+'จาก '+M[bi-1]+' '+f(Math.abs(df))+' · ':'')+'มีเช็คค้างจ่าย '+f(bk[4])}
+ else{$('bv').innerHTML='<span style="font-size:22px">ยังไม่มีข้อมูลเดือนนี้</span>';$('br').innerHTML=Object.keys(BK).map(k=>row('สิ้นเดือน '+M[k]+' 69',f(bs(BK[k])))).join('');$('bn').textContent='ยอดคงเหลือแสดงได้เฉพาะเดือนที่มีงบฐานะการเงิน'}
  const C=OUT.map((c,i)=>({n:c[0],i,t:cT(c,s),r:c[1].map(r=>[r[0],at(r,s)]).filter(r=>r[1]).sort((a,b)=>b[1]-a[1])}));
  $('er').innerHTML=C.filter(c=>c.t).map(c=>c).sort((a,b)=>b.t-a.t).map(c=>row(c.n,f(c.t))).join('')+row('รวม',f(E),'tot');
  $('ct').textContent=(sel<0?'11 เดือนนี้':'เดือน '+nm)+' จ่ายค่าอะไรบ้าง';
